@@ -25,7 +25,7 @@ We will need to build a digitally signed Android release APK file to distribute 
 Follow the on screen instruction to type in your password and information. Please save this key in a safe location. You will need it again when you sign a new build and release an update. 
 
 3. Build an release version of your app
-`$ ionic build --release android`
+`$ ionic cordova build --release android`
 It will generate an android-release-unsigned.apk file under your platform/android/build/output/apk path. Copy the apk file into your app root folder so you do not need to type in the path. 
 
 4. Sign your release build apk. 
